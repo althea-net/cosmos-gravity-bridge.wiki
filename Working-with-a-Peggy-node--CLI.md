@@ -1,6 +1,7 @@
 ## Working with a Peggy node/ CLI
 This page contains some commands and queries that can become handy when testing or developing in the project.
 
+🚧  **This is all WIP. Commands and arguments may change**  🚧 
 
 ## Start a local single node testnet
 * Create a new test key
