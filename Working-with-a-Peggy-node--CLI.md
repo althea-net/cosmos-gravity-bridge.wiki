@@ -108,3 +108,9 @@ curl http://localhost:1317/peggy/valset_confirm/101 -H "Content-Type: applicatio
 # validatorAddress: cosmos12flmaejjvzdtz58s4m5avx30wm8uffe7ycj4l9
 curl -X POST http://localhost:1317/peggy/query_valset_confirm  -H "Content-Type: application/json" -d '{"nonce":"101", "address":"cosmos12flmaejjvzdtz58s4m5avx30wm8uffe7ycj4l9"}'
 ```
+
+* Query last pending valset update request
+```sh
+# cosmos12flmaejjvzdtz58s4m5avx30wm8uffe7ycj4l9 : cosmos address of the orchestrator
+curl http://localhost:1317/peggy/pending_valset_requests/cosmos12flmaejjvzdtz58s4m5avx30wm8uffe7ycj4l9 -H "Content-Type: application/json"
+```
