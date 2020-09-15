@@ -85,13 +85,24 @@ peggycli rest-server --laddr tcp://0.0.0.0:1317 --trust-node
 curl http://localhost:1317/peggy/current_valset -H "Content-Type: application/json"
 ```
 
-* View request data for the `MultiSig Set` update
+* List most recent requests for the `MultiSig Set` update. Limited to 5 elements
+```sh
+curl http://localhost:1317/peggy/valset_requests -H "Content-Type: application/json"
+```
+
+* View single request data for the `MultiSig Set` update
 ```sh
 # nonce=height: 101
 curl http://localhost:1317/peggy/valset_request/101  -H "Content-Type: application/json"
 ```
 
-* View signed update confirmation
+* View all signed update confirmation for a nonce
+```sh
+# nonce=height: 101
+curl http://localhost:1317/peggy/valset_confirm/101 -H "Content-Type: application/json"
+```
+
+* View single signed update confirmation
 ```sh
 # nonce=height: 101
 # validatorAddress: cosmos12flmaejjvzdtz58s4m5avx30wm8uffe7ycj4l9
